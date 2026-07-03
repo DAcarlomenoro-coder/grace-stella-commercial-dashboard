@@ -24,7 +24,7 @@ def render(df):
 
     left, right = st.columns([2.2, 1])
     with left:
-        st.markdown(f"""
+        summary = f"""
 <div class="insight-box">
     <strong>Executive Commercial Briefing</strong><br><br>
 
@@ -45,7 +45,8 @@ def render(df):
     <strong>{top_product}</strong>, and expand bundle-led campaigns since 
     <strong>{top_promo}</strong> delivered the highest gross profit among promotions.
 </div>
-""", unsafe_allow_html=True)
+"""
+        st.markdown(summary, unsafe_allow_html=True)
 
     with right:
         health_score = 91 if margin >= 50 else 78
