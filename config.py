@@ -1,0 +1,12 @@
+# Grace & Stella inspired palette
+FOREST = "#1E4D3A"
+FOREST_DARK = "#143728"
+DARK_SAGE = "#3C6E57"
+SAGE = "#A9C5B3"
+CREAM = "#F7F6F2"
+BEIGE = "#EFE9E2"
+GOLD = "#C7A55B"
+CORAL = "#FF5A5F"
+TEXT = "#2B2B2B"
+MUTED = "#6B7280"
+WHITE = "#FFFFFF"
